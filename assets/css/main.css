@@ -616,6 +616,81 @@ svg {
   font-weight: 700;
 }
 
+.toolbox-section {
+  color: var(--white);
+  background: var(--ink);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.toolbox-section .section-label {
+  color: var(--teal);
+}
+
+.toolbox-section .section-heading > p {
+  color: rgba(255, 255, 255, 0.56);
+}
+
+.toolbox-accent {
+  color: var(--teal);
+}
+
+.toolbox-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+.toolbox-card {
+  min-width: 0;
+  padding: 18px;
+  background: #0d3037;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 24px;
+}
+
+.toolbox-embed {
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #041116;
+  border-radius: 16px;
+}
+
+.toolbox-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.toolbox-label {
+  margin: 24px 0 0;
+  color: var(--amber);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.15em;
+}
+
+.toolbox-card h3 {
+  margin: 13px 0 10px;
+  font-size: clamp(24px, 2.4vw, 36px);
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.toolbox-card > p:last-child {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.toolbox-actions {
+  max-width: 1450px;
+  margin: 36px auto 0;
+}
+
 .work-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -943,6 +1018,11 @@ footer {
 
   .capability ul {
     grid-column: 2;
+  }
+
+  .toolbox-grid {
+    grid-template-columns: 1fr;
+    max-width: 720px;
   }
 
   .work-card {
